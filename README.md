@@ -51,7 +51,6 @@ Uso **ferramentas de IA como apoio ao ciclo de desenvolvimento** — do protóti
 [![Email](https://img.shields.io/badge/Email-tahlly.dev@gmail.com-EA4335?style=flat&logo=gmail)](mailto:tahlly.dev@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-tahlly-181717?style=flat&logo=github)](https://github.com/tahlly)
 
-📱 (21) 97670-8742
 
 ---
 
